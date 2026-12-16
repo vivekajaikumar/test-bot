@@ -1,1 +1,1 @@
-a simple chatbot
+a simple chatbot using react and livekit
